@@ -1,0 +1,42 @@
+# Virtual environment
+venv/
+env/
+.env
+
+# Python cache
+__pycache__/
+*.pyc 
+*.pyo 
+*.pyd 
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints 
+
+# Data files (too large for github)
+data/raw/*.csv 
+data/raw/*.json 
+data/processed/*.csv 
+
+
+# Saved models (use git-lfs or store in cloud)
+models/*.pkl 
+models/*.h5 
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+config_secret.py
+*.env 
+api_keys.txt 
+
+# Logs 
+*.logs 
+logs/  
